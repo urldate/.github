@@ -4,9 +4,10 @@
 
 <br>
 
-<a href="https://github.com/urldate/active-blocklists"><img src="https://img.shields.io/badge/ACTIVE%20DOMAINS-4%2C394%2C157-22d3ee?style=for-the-badge&labelColor=0b1226" alt="4,394,157 active domains"></a>
-<img src="https://img.shields.io/badge/CATEGORIES-20-a855f7?style=for-the-badge&labelColor=0b1226" alt="20 categories">
-<img src="https://img.shields.io/badge/DNS-VERIFIED-67e8f9?style=for-the-badge&labelColor=0b1226" alt="DNS verified">
+<a href="https://github.com/urldate/active-blocklists"><img src="https://img.shields.io/badge/ACTIVE%20DOMAINS-4%2C394%2C157-22d3ee?style=flat-square&labelColor=0b1226" alt="4,394,157 active domains"></a>
+<img src="https://img.shields.io/badge/CATEGORIES-20-a855f7?style=flat-square&labelColor=0b1226" alt="20 categories">
+<img src="https://img.shields.io/badge/FORMAT-txt%20%C2%B7%20one%20per%20line-67e8f9?style=flat-square&labelColor=0b1226" alt="txt format">
+<img src="https://img.shields.io/badge/USE-research%20%26%20education-818cf8?style=flat-square&labelColor=0b1226" alt="research and education">
 
 <br>
 
@@ -35,7 +36,7 @@ No paywalls, no tracking, no dead-list padding. If a domain no longer resolves, 
 <div align="center">
 
 <a href="https://github.com/urldate/active-blocklists">
-<img src="https://img.shields.io/badge/urldate%20%2F%20active--blocklists-22d3ee?style=for-the-badge&logo=github&labelColor=0b1226" alt="active-blocklists">
+<img src="https://img.shields.io/badge/urldate%20%2F%20active--blocklists-22d3ee?style=flat-square&logo=github&labelColor=0b1226" alt="active-blocklists">
 </a>
 
 </div>
